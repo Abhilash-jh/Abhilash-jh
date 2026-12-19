@@ -1,114 +1,137 @@
 <div align="center">
 
-# Hi, I'm Behara Sai Abhilash
+# Behara Sai Abhilash
 
-### MCA Graduate | Entry-Level Software Engineer, Python, Backend & Full-Stack Developer
+**MCA Graduate · Aspiring Software Engineer**
 
-Building web applications, REST APIs, cloud-backed tools, and applied ML/CV solutions with hands-on internship and project experience.
+Building practical full-stack web applications, REST APIs, and applied machine learning tools.
 
+<br />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://abhilashbehara.xyz/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/behara-sai-abhilash-1457982a2/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhilash-jh)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://abhilashbehara.xyz/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beharasaiabhilash1@gmail.com)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Abhilash-jh&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/Abhilash-jh)
 
 </div>
 
 ---
 
-## Career Objective
-
-Entry-level software engineer and MCA graduate (Vijayawada, India) seeking **Software Engineer**, **Python Developer**, **Backend Developer**, and **Full-Stack Developer** roles. Experienced through four internships and academic/personal projects in building RESTful APIs, full-stack web apps, database-backed systems, and computer vision/ML prototypes—focused on clean code, debugging, testing, and practical delivery.
-
-- **In Progress (Not Completed):** **DevPilot** — AI-Powered Software Engineering Platform (active development; documentation and architecture notes will be added as milestones ship).
-- **Open To:** Entry-level SWE, Python, Backend, Full-Stack, and applied AI/GenAI opportunities.
-
----
-
-## Technical Skills
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) `RESTful APIs` `Django (Resume)` |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) `Amazon DynamoDB` |
-| **Cloud & AWS** | `AWS Lambda (Basic)` `Amazon S3` `Amazon Cognito` `AWS Amplify` `Amazon API Gateway` |
-| **AI / ML & CV** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) `MediaPipe` `NumPy` `Pandas` ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=TensorFlow&logoColor=white) |
-| **Tools & Practices** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) `Postman (Basic)` `API Integration` `Testing & Debugging` |
-
----
-
-## Internship Experience
-
-- **Python Full Stack Developer Intern — VAWE Global** *(Jan 2026 – Jun 2026)*
-  Integrated Python computer vision and speech-processing modules into a sign language translation application, implemented gesture recognition features with OpenCV and MediaPipe, and handled functional testing, debugging, and feature integration.
-- **MERN Stack Developer Intern — VXL IT Solutions** *(Sep 2025 – Dec 2025)*
-  Built React.js components integrated with Node.js/Express.js RESTful APIs, implemented MongoDB/Mongoose operations for student records and results, and worked on admin authentication and CRUD flows.
-- **Java Full Stack Developer Intern — VXL IT Solutions** *(Jan 2024 – May 2024)*
-  Developed **CryptCloud**, a Java web application using Servlets, JSP, and JDBC for backend logic and relational database connectivity.
-- **Software Development Intern — VXL IT Solutions** *(Jul 2023 – Aug 2023)*
-  Built a To-Do List application supporting task creation, updates, deletion, organization, testing, and debugging.
-
----
-
-## Projects
-
-| Project | Summary | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **ApplyTrack** | Full-stack job application tracking platform with dashboard, status tracking, and a Chrome extension to score job descriptions against skills and save roles. | React.js, Python, AWS Lambda, API Gateway, DynamoDB, Cognito | [GitHub](https://github.com/Abhilash-jh) · [Portfolio](https://abhilashbehara.xyz/) |
-| **Student Result Management System** | Full-stack academic portal with admin auth, CRUD APIs, student search, semester marks, result views, and photo uploads. | MongoDB, Express.js, React.js, Node.js | [GitHub](https://github.com/Abhilash-jh) |
-| **SignBridge** | Camera-based sign language translation tool with text/speech output plus text-to-sign, speech-to-sign, learning, and emergency modes. | Python, OpenCV, MediaPipe, Speech Processing | [GitHub](https://github.com/Abhilash-jh) |
-| **DDoS Attack Detection** | Intrusion detection system comparing ML classifiers for benign vs. DDoS traffic with a Flask evaluation dashboard. | Python, Scikit-learn, Pandas, NumPy, Flask | [GitHub](https://github.com/Abhilash-jh) |
-
-> Additional resume project: **To-Do List Application** (CRUD task management and productivity workflows). Direct repository and live demo URLs for individual projects will be linked here as each repo is published.
-
----
-
-## Education
-
-- **Master of Computer Applications (MCA)** — Andhra Loyola College (Autonomous), Vijayawada *(Aug 2024 – Jul 2026)* · **CGPA: 9.03/10**
-- **B.Sc. in Computer Science, Mathematics & Physics** — K.B.N. College, Vijayawada *(Nov 2021 – May 2024)* · **CGPA: 8.31/10**
-
----
-
-## Certifications & Assessments
-
-- **Programming in Python — NPTEL** · Elite Certification (**90%**)
-- **Google AI Professional Certificate** — Google
-- **Artificial Intelligence Fundamentals** — IBM SkillsBuild
-- **English Proficiency — TestGorilla** · Verified, 99th Percentile (2026)
-- **TCS iON Career Edge – Young Professional** — TCS iON
-
----
-
-## GitHub Activity & Stats
+### Tech Stack
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Abhilash-jh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhilash-jh&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="Abhilash GitHub Stats" />
-</picture>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Abhilash-jh&theme=tokyonight&hide_border=true">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhilash-jh&theme=default&hide_border=true" alt="Abhilash GitHub Streak" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash-jh&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash-jh&layout=compact&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="Abhilash Top Languages" />
-</picture>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Amazon DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Amazon Cognito](https://img.shields.io/badge/AWS_Cognito-DD344C?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
+![Amazon API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
 ---
 
-## Contact
+### Featured Projects
 
-- **Portfolio:** [abhilashbehara.xyz](https://abhilashbehara.xyz/)
-- **GitHub:** [github.com/Abhilash-jh](https://github.com/Abhilash-jh)
-- **LinkedIn:** [linkedin.com/in/behara-sai-abhilash-1457982a2](https://www.linkedin.com/in/behara-sai-abhilash-1457982a2/)
-- **Email:** [beharasaiabhilash1@gmail.com](mailto:beharasaiabhilash1@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abhilash-jh/ApplyTrack">ApplyTrack</a></h4>
+      <p>Full-stack job application tracker with a Chrome extension for skill-match scoring and role management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda" />
+        <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abhilash-jh/student-result-management-system">Student Result Management System</a></h4>
+      <p>MERN stack academic portal featuring admin authentication, CRUD APIs, and semester result management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abhilash-jh/SignBridge">SignBridge</a></h4>
+      <p>Camera-based sign language translation tool supporting text, speech, learning, and emergency communication.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" alt="MediaPipe" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Abhilash-jh/DDOS-attacks-using-ML">DDoS Attack Detection</a></h4>
+      <p>Machine learning intrusion detection system with a Flask dashboard for network traffic classification.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Education & Certifications
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Education</h4>
+      <ul>
+        <li><strong>MCA</strong> — Andhra Loyola College · <code>9.03 / 10</code></li>
+        <li><strong>B.Sc. Computer Science</strong> — K.B.N. College · <code>8.31 / 10</code></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Certifications</h4>
+      <ul>
+        <li><strong>NPTEL Programming in Python</strong> — Elite (90%)</li>
+        <li><strong>Google AI Professional Certificate</strong></li>
+        <li><strong>IBM AI Fundamentals</strong></li>
+        <li><strong>TCS iON Career Edge</strong></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Abhilash-jh&show_icons=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&hide_border=true&include_all_commits=true&count_private=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhilash-jh&show_icons=true&theme=transparent&title_color=0969DA&text_color=24292F&icon_color=0969DA&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash-jh&layout=compact&theme=transparent&title_color=58A6FF&text_color=C9D1D9&hide_border=true&include_all_commits=true&count_private=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash-jh&layout=compact&theme=transparent&title_color=0969DA&text_color=24292F&hide_border=true&include_all_commits=true&count_private=true" alt="Top Languages" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Abhilash-jh&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true" />
+    <img height="165" src="https://streak-stats.demolab.com/?user=Abhilash-jh&theme=transparent&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&hide_border=true" alt="GitHub Streak" />
+  </picture>
+</div>
