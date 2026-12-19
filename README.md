@@ -99,24 +99,38 @@ Building practical full-stack web applications, REST APIs, and applied machine l
   <tr>
     <td width="50%" valign="top">
       <h4>Education</h4>
-      <ul>
-        <li><strong>MCA</strong> — Andhra Loyola College · <code>9.03 / 10</code></li>
-        <li><strong>B.Sc. Computer Science</strong> — K.B.N. College · <code>8.31 / 10</code></li>
-      </ul>
+      <p>
+        <strong>MCA</strong><br />
+        <sub>Andhra Loyola College (Autonomous), Vijayawada</sub><br />
+        <img src="https://img.shields.io/badge/CGPA-9.03%2F10-0969DA?style=flat-square" alt="CGPA 9.03/10" />
+      </p>
+      <p>
+        <strong>B.Sc. Computer Science</strong><br />
+        <sub>K.B.N. College, Vijayawada</sub><br />
+        <img src="https://img.shields.io/badge/CGPA-8.31%2F10-0969DA?style=flat-square" alt="CGPA 8.31/10" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <h4>Certifications</h4>
-      <ul>
-        <li><strong>NPTEL Programming in Python</strong> — Elite (90%)</li>
-        <li><strong>Google AI Professional Certificate</strong></li>
-        <li><strong>IBM AI Fundamentals</strong></li>
-        <li><strong>TCS iON Career Edge</strong></li>
-      </ul>
+      <p>
+        <strong>NPTEL Programming in Python</strong><br />
+        <img src="https://img.shields.io/badge/Elite-90%25-0969DA?style=flat-square" alt="Elite 90%" />
+      </p>
+      <p>
+        <strong>Google AI Professional Certificate</strong><br />
+        <img src="https://img.shields.io/badge/Google-1F2937?style=flat-square&logo=google&logoColor=white" alt="Google" />
+      </p>
+      <p>
+        <strong>IBM AI Fundamentals</strong><br />
+        <img src="https://img.shields.io/badge/IBM-1F2937?style=flat-square" alt="IBM" />
+      </p>
+      <p>
+        <strong>TCS iON Career Edge – Young Professional</strong><br />
+        <img src="https://img.shields.io/badge/TCS_iON-1F2937?style=flat-square" alt="TCS iON" />
+      </p>
     </td>
   </tr>
 </table>
-
----
 
 ### GitHub Activity
 
